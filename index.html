@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Sombre</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="navbar" aria-label="Navigation principale">
+        <a class="brand" href="#top" aria-label="Accueil">
+          <span class="brand-mark">A</span>
+          <span>
+            <strong>Alex Morgan</strong>
+            <small>Portfolio creatif</small>
+          </span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#projets">Projets</a>
+          <a href="#processus">Processus</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <a class="nav-cta" href="#contact">Me contacter</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Designer UI / Developpeur front-end</p>
+          <h1>Je cree des experiences web nettes, rapides et memorables.</h1>
+          <p class="hero-text">
+            Portfolio sombre inspire d'une mise en page editoriale: grande image, contenu dense,
+            cartes propres et navigation fluide.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projets">Voir les projets</a>
+            <a class="button ghost" href="#contact">Discuter</a>
+          </div>
+        </div>
+
+        <figure class="hero-media" aria-label="Portrait de portfolio">
+          <img
+            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1200&q=80"
+            alt="Portrait professionnel"
+          />
+          <figcaption>
+            <strong>8+</strong>
+            <span>annees d'experience digitale</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="intro" id="services">
+        <p class="section-kicker">Expertise</p>
+        <h2>Un profil polyvalent pour transformer une idee en interface solide.</h2>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="icon">01</span>
+            <h3>Direction artistique</h3>
+            <p>Identite visuelle, systemes de couleurs, hierarchie typographique et univers de marque.</p>
+          </article>
+          <article class="service-card">
+            <span class="icon">02</span>
+            <h3>UI design</h3>
+            <p>Maquettes responsive, composants reutilisables et parcours concus pour etre simples.</p>
+          </article>
+          <article class="service-card">
+            <span class="icon">03</span>
+            <h3>Developpement</h3>
+            <p>HTML, CSS et JavaScript propres, animations legeres et performances surveillees.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects" id="projets">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Selection</p>
+            <h2>Projets recents</h2>
+          </div>
+          <div class="filters" aria-label="Filtrer les projets">
+            <button class="filter active" type="button" data-filter="all">Tous</button>
+            <button class="filter" type="button" data-filter="web">Web</button>
+            <button class="filter" type="button" data-filter="brand">Brand</button>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="web">
+            <img
+              src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80"
+              alt="Interface de bureau moderne"
+            />
+            <div>
+              <span>Web app</span>
+              <h3>Tableau de bord SaaS</h3>
+              <p>Design system sombre, vues analytiques et micro-interactions.</p>
+            </div>
+          </article>
+          <article class="project-card" data-category="brand">
+            <img
+              src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80"
+              alt="Composition graphique coloree"
+            />
+            <div>
+              <span>Brand</span>
+              <h3>Identite studio</h3>
+              <p>Direction visuelle, logo, palette et supports numeriques.</p>
+            </div>
+          </article>
+          <article class="project-card" data-category="web">
+            <img
+              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+              alt="Ordinateur affichant une interface"
+            />
+            <div>
+              <span>Front-end</span>
+              <h3>Site editorial</h3>
+              <p>Experience responsive avec grille visuelle et chargement rapide.</p>
+            </div>
+          </article>
+          <article class="project-card" data-category="brand">
+            <img
+              src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80"
+              alt="Espace de travail lumineux"
+            />
+            <div>
+              <span>Campagne</span>
+              <h3>Lancement produit</h3>
+              <p>Pages de conversion, visuels sociaux et assets de presentation.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="process" id="processus">
+        <div>
+          <p class="section-kicker">Methode</p>
+          <h2>De la premiere idee a la livraison.</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <strong>Explorer</strong>
+            <span>Objectifs, audience, references et contraintes.</span>
+          </li>
+          <li>
+            <strong>Designer</strong>
+            <span>Wireframes, maquettes, composants et prototypes.</span>
+          </li>
+          <li>
+            <strong>Construire</strong>
+            <span>Integration responsive, animations et optimisation.</span>
+          </li>
+        </ol>
+      </section>
+
+      <section class="contact" id="contact">
+        <div>
+          <p class="section-kicker">Disponible</p>
+          <h2>Un projet a rendre plus clair, plus beau, plus utile ?</h2>
+        </div>
+        <a class="button primary" href="mailto:hello@example.com">hello@example.com</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Alex Morgan. Portfolio sombre.</p>
+      <a href="#top">Retour en haut</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
